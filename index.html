@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Butterfly Signature</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.1/lib/anime.min.js"></script>
+</head>
+
+<body class="min-h-screen bg-gradient-to-br from-amber-50 via-yellow-50 to-orange-50 overflow-x-hidden">
+
+
+  <header id="header" class="bg-white shadow-lg shadow-black/5">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-14 h-14 bg-gradient-to-br from-yellow-400 to-amber-500 rounded-2xl flex items-center justify-center shadow-lg overflow-hidden">
+          <img src="Images/Butterfly logo.png" alt="Butterfly Signature Logo" class="w-10 h-10 object-contain" />
+        </div>
+        <div>
+          <h1 class="text-2xl font-bold text-gray-900">Butterfly Signature</h1>
+          <p class="text-sm text-gray-600">Framing Excellence</p>
+        </div>
+      </div>
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="#home" class="text-gray-700 font-medium hover:text-gray-900">Home</a>
+        <a href="#basic" class="text-gray-700 font-medium hover:text-gray-900">Basic Frames</a>
+        <a href="#custom" class="text-gray-700 font-medium hover:text-gray-900">Custom Frames</a>
+        <a href="#contact"
+           class="bg-gradient-to-r from-yellow-400 to-amber-500 text-white px-6 py-2.5 rounded-full font-semibold shadow-md hover:shadow-lg transition">
+           Contact Us
+        </a>
+      </nav>
+    </div>
+  </header>
+
+
+  <main class="max-w-7xl mx-auto px-6 py-10">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+
+
+      <div>
+        <div class="inline-flex items-center gap-2 bg-yellow-100 text-amber-800 px-4 py-2 rounded-full text-sm font-medium mb-5">
+          <span id="twinkle" class="text-amber-800 inline-block">✨</span> Premium Framing Solutions
+        </div>
+
+        <div id="hero-text">
+          <h2 class="text-5xl md:text-6xl font-bold text-gray-900 mb-2">Frame Your</h2>
+          <h2 class="text-5xl md:text-6xl font-bold bg-gradient-to-r from-yellow-500 to-amber-600 bg-clip-text text-transparent mb-6">
+            Precious Moments
+          </h2>
+          <p class="text-lg text-gray-700 mb-6 max-w-lg">
+            From timeless classics to bespoke creations, we bring your vision to life.
+          </p>
+        </div>
+
+        <div id="buttons" class="flex gap-4 mb-10">
+          <button class="group bg-gradient-to-r from-yellow-400 to-amber-500 text-black px-8 py-4 rounded-full font-semibold flex items-center gap-3">
+            Get Started
+            <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
+          </button>
+          <button class="bg-white border-2 border-gray-200 px-8 py-4 rounded-full font-semibold transition-colors hover:bg-black hover:text-white">
+            Browse Frames
+          </button>
+        </div>
+
+        <div id="stats" class="grid grid-cols-3 gap-8">
+          <div>
+            <div class="text-4xl font-bold"><span class="stat" data-value="500">0</span>+</div>
+            <div class="text-sm text-gray-600">Happy Customers</div>
+          </div>
+          <div>
+            <div class="text-4xl font-bold"><span class="stat" data-value="1000">0</span>+</div>
+            <div class="text-sm text-gray-600">Frames Crafted</div>
+          </div>
+          <div>
+            <div class="text-4xl font-bold"><span class="stat" data-value="100">0</span>%</div>
+            <div class="text-sm text-gray-600">Satisfaction</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="image" class="relative rotate-[-3deg]">
+        <div class="absolute inset-0 bg-white rounded-3xl shadow-2xl shadow-black/10 -z-10 rotate-[0deg] scale-[1.02]"></div>
+        <div class="rounded-3xl overflow-hidden shadow-2xl shadow-black/20 aspect-[4/4] bg-yellow-400 rotate-[2deg]">
+          <img
+            src="Images/Frame.png"
+            class="w-full h-full object-cover opacity-90"
+          />
+
+          <div id="badges" class="absolute inset-0 pointer-events-none">
+            <div class="absolute top-8 right-8 bg-white rounded-2xl shadow-xl p-5 flex items-center gap-3 rotate-[4deg]">
+              <div class="w-12 h-12 bg-yellow-100 rounded-xl flex items-center justify-center text-2xl">🎨</div>
+              <div>
+                <div class="font-bold text-gray-900">Custom Design</div>
+                <div class="text-sm text-gray-600">Your vision, our craft</div>
+              </div>
+            </div>
+            <div class="absolute bottom-8 left-8 bg-white rounded-2xl shadow-xl p-5 flex items-center gap-3 rotate-[-4deg]">
+              <div class="w-12 h-12 bg-yellow-100 rounded-xl flex items-center justify-center text-2xl">🏆</div>
+              <div>
+                <div class="font-bold text-gray-900">Award Winning</div>
+                <div class="text-sm text-gray-600">Excellence in craftsmanship</div>
+              </div>
+            </div>
+            <div class="absolute bottom-8 right-8 bg-gray-900 text-white px-4 py-2 rounded-full shadow-xl rotate-[6deg]">
+              ⚡ Made in Bolt
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Animations -->
+  <script>
+    anime({
+      targets: '#header',
+      translateY: [-50, 0],
+      opacity: [0, 1],
+      duration: 1000,
+      easing: 'easeOutExpo'
+    });
+
+    anime({
+      targets: '#hero-text > *',
+      translateX: [-100, 0],
+      opacity: [0, 1],
+      delay: anime.stagger(150),
+      easing: 'easeOutExpo'
+    });
+
+    anime({
+      targets: '#buttons button',
+      scale: [0, 1],
+      opacity: [0, 1],
+      delay: anime.stagger(150, { start: 600 }),
+      easing: 'easeOutBack'
+    });
+
+    anime({
+      targets: '#image',
+      translateX: [100, 0],
+      opacity: [0, 1],
+      delay: 400,
+      easing: 'easeOutExpo'
+    });
+
+    anime({
+      targets: '#badges > *',
+      scale: [0, 1],
+      opacity: [0, 1],
+      delay: anime.stagger(200, { start: 1000 }),
+      easing: 'easeOutBack'
+    });
+
+    anime({
+      targets: '.stat',
+      innerHTML: el => [0, el.dataset.value],
+      round: 1,
+      duration: 2000,
+      delay: anime.stagger(200),
+      easing: 'easeOutExpo'
+    });
+
+    anime({
+      targets: '#badges > *',
+      translateY: [-10, 10],
+      direction: 'alternate',
+      loop: true,
+      easing: 'easeInOutSine',
+      duration: 2000
+    });
+
+    anime({
+      targets: '#twinkle',
+      scale: [1, 1.25],
+      opacity: [0.8, 1],
+      duration: 1200,
+      direction: 'alternate',
+      loop: true,
+      easing: 'easeInOutSine'
+    });
+  </script>
+
+</body>
+</html>
